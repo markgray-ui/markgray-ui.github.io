@@ -1,2 +1,1 @@
-# markgray-ui.github.io
-Personal Fleet API public key only
+Personal Tesla Fleet API public key only. No secrets.
